@@ -7,7 +7,7 @@ public class MyClass {
     System.out.print("Skriv inn poeng\nPoeng: ");
     int poeng = scan.nextInt();
     
-    if (poeng < 0 && poeng > 100) {
+    if (poeng < 0 || poeng > 100) {
         System.out.println("Poeng må være mellom 0 og 100.");
     }
     
