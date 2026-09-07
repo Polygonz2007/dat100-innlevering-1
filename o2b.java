@@ -10,6 +10,7 @@ public class MyClass {
         
         if (poeng < 0 || poeng > 100) {
             System.out.println("Poeng må være mellom 0 og 100.");
+            continue;
         }
         
         char karakter = poeng_til_karakter(poeng);
